@@ -52,7 +52,7 @@ class DatabaseSeeder extends Seeder
             ['email' => 'staff@komisi.go.id'],
             [
                 'name'     => 'Staff Komisi',
-                'password' => Hash::make('password'),
+                'password' => Hash::make('staff komisi'),
                 'role'     => 'user',
                 'jabatan'  => 'Staff Pengawas Lapangan',
                 'no_hp'    => '089876543210',
