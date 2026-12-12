@@ -23,28 +23,28 @@
 <div class="row g-3">
     <div class="col-md-4">
         <div class="card border-0 shadow-sm rounded-3">
-            <div class="card-body">
-                <div class="text-muted small">Status Autentikasi</div>
-                <div class="fs-5 fw-bold text-success mt-1">Aktif (Admin)</div>
-                <div class="small text-muted mt-1">Dilindungi RoleMiddleware</div>
+            <div class="card-body p-4">
+                <div class="text-muted small fw-semibold">Total Bidang Pengawasan</div>
+                <div class="fs-3 fw-bold text-primary mt-1">0</div>
+                <div class="small text-muted mt-1">Bidang terdaftar dalam komisi</div>
             </div>
         </div>
     </div>
     <div class="col-md-4">
         <div class="card border-0 shadow-sm rounded-3">
-            <div class="card-body">
-                <div class="text-muted small">Tahap Berikutnya (Step 4)</div>
-                <div class="fs-5 fw-bold text-dark mt-1">Bidang & Agenda</div>
-                <div class="small text-muted mt-1">CRUD Master & Jadwal Pengawasan</div>
+            <div class="card-body p-4">
+                <div class="text-muted small fw-semibold">Agenda Pengawasan Aktif</div>
+                <div class="fs-3 fw-bold text-success mt-1">0</div>
+                <div class="small text-muted mt-1">Jadwal pengawasan berjalan</div>
             </div>
         </div>
     </div>
     <div class="col-md-4">
         <div class="card border-0 shadow-sm rounded-3">
-            <div class="card-body">
-                <div class="text-muted small">Database Terhubung</div>
-                <div class="fs-5 fw-bold text-primary mt-1">kepengawasan_komisi</div>
-                <div class="small text-muted mt-1">MySQL Port 8111</div>
+            <div class="card-body p-4">
+                <div class="text-muted small fw-semibold">Laporan Kegiatan Masuk</div>
+                <div class="fs-3 fw-bold text-dark mt-1">0</div>
+                <div class="small text-muted mt-1">Total laporan lapangan dari staff</div>
             </div>
         </div>
     </div>

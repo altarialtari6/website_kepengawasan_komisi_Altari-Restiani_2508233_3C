@@ -20,7 +20,12 @@
     </div>
 </div>
 
-<div class="alert alert-info border-0 shadow-sm">
-    <strong>Fondasi Akun & Profil Siap!</strong> Pada <strong>Step 4 & Step 5</strong>, halaman ini akan menampilkan daftar jadwal <em>Agenda Pengawasan</em> dari Kepala Komisi beserta tombol pengiriman laporan lapangan.
+<div class="card border-0 shadow-sm rounded-3">
+    <div class="card-body p-4">
+        <h6 class="fw-bold mb-1">Daftar Agenda Pengawasan Tersedia</h6>
+        <p class="text-muted small mb-0">
+            Belum ada jadwal agenda pengawasan yang diterbitkan oleh Kepala Komisi saat ini.
+        </p>
+    </div>
 </div>
 @endsection

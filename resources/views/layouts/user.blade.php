@@ -22,16 +22,10 @@
                 Beranda Staff
             </a>
 
-            <div class="px-4 pt-3 pb-1 text-uppercase text-secondary" style="font-size: 0.7rem; letter-spacing: 0.06em;">
-                Kegiatan Lapangan (Step 5)
-            </div>
-            <span class="nav-link text-secondary" style="cursor: not-allowed; opacity: 0.6;">
-                Laporan Kegiatan Saya (Segera)
-            </span>
+            <a href="#" class="nav-link">
+                Laporan Kegiatan Saya
+            </a>
 
-            <div class="px-4 pt-3 pb-1 text-uppercase text-secondary" style="font-size: 0.7rem; letter-spacing: 0.06em;">
-                Akun & Keamanan
-            </div>
             <a href="{{ route('profile.edit') }}"
                class="nav-link {{ request()->routeIs('profile.*') ? 'active' : '' }}">
                 Profil & Kata Sandi

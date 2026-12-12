@@ -22,22 +22,18 @@
                 Dashboard Utama
             </a>
 
-            <div class="px-4 pt-3 pb-1 text-uppercase text-secondary" style="font-size: 0.7rem; letter-spacing: 0.06em;">
-                Modul Pengawasan (Step 4)
-            </div>
-            <span class="nav-link text-secondary" style="cursor: not-allowed; opacity: 0.6;">
-                Data Bidang (Segera)
-            </span>
-            <span class="nav-link text-secondary" style="cursor: not-allowed; opacity: 0.6;">
-                Agenda Pengawasan (Segera)
-            </span>
-            <span class="nav-link text-secondary" style="cursor: not-allowed; opacity: 0.6;">
-                Rekap Laporan (Segera)
-            </span>
+            <a href="#" class="nav-link">
+                Data Bidang
+            </a>
 
-            <div class="px-4 pt-3 pb-1 text-uppercase text-secondary" style="font-size: 0.7rem; letter-spacing: 0.06em;">
-                Akun & Keamanan
-            </div>
+            <a href="#" class="nav-link">
+                Agenda Pengawasan
+            </a>
+
+            <a href="#" class="nav-link">
+                Rekap Laporan
+            </a>
+
             <a href="{{ route('profile.edit') }}"
                class="nav-link {{ request()->routeIs('profile.*') ? 'active' : '' }}">
                 Profil & Kata Sandi
