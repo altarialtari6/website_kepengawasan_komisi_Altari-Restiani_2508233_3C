@@ -1,7 +1,7 @@
 @extends('layouts.user')
 
 @section('title', 'Beranda Staff Komisi')
-@section('page-title', 'Beranda Staff Lapangan')
+@section('page-title', 'Beranda Staff Komisi')
 
 @section('content')
 <div class="card border-0 shadow-sm rounded-3 mb-4">

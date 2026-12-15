@@ -13,7 +13,7 @@
     <aside id="sidebar-wrapper">
         <div class="sidebar-heading">
             Monitoring Komisi
-            <div class="small fw-normal text-secondary mt-1" style="font-size: 0.78rem;">Portal Staff Lapangan</div>
+            <div class="small fw-normal text-secondary mt-1" style="font-size: 0.78rem;">Portal Staff Komisi</div>
         </div>
 
         <nav class="nav flex-column sidebar-nav mt-3 flex-grow-1">
