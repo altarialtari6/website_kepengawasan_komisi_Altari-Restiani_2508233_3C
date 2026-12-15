@@ -50,7 +50,8 @@ class ProfileController extends Controller
         ]);
 
         // Jika pengguna mengunggah foto profil baru
-        if ($request->hasFile('foto_profil')) {
+        // hasFile berhubungan dengan atribut di ../../profile/edit.blade.php 
+        if ($request->hasFile('foto_profil')) { 
             // Hapus foto lama dari storage jika ada
             if ($user->foto_profil && Storage::disk('public')->exists($user->foto_profil)) {
                 Storage::disk('public')->delete($user->foto_profil);

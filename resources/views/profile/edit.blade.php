@@ -12,6 +12,7 @@
                 <h6 class="mb-0 fw-bold">Informasi Biodata & Foto Profil</h6>
             </div>
             <div class="card-body p-4">
+                <!-- enctype hrus ada supaya bisa edit gambar profil, jika tidak akan bernilai false hasFile di ProfileController.php -->
                 <form action="{{ route('profile.update') }}" method="POST" enctype="multipart/form-data">
                     @csrf
                     @method('PUT')

@@ -6,7 +6,7 @@
 //     return view('welcome');
 // });
 
-// ini yang diubah
+// ini yang diubah, dan use itu buat manggil file lain untuk saling terhubung 
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
