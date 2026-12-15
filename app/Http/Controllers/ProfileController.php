@@ -23,7 +23,9 @@ class ProfileController extends Controller
     // Menampilkan halaman Edit Profil & Ubah Password
     public function edit()
     {
+        // berhubungan sama routes/web.php
         $user = Auth::user();
+        // berhubungan sm resources views edit.blade.php
         return view('profile.edit', compact('user'));
     }
 
@@ -51,8 +53,9 @@ class ProfileController extends Controller
 
         // Jika pengguna mengunggah foto profil baru
         // hasFile berhubungan dengan atribut di ../../profile/edit.blade.php 
+        // Hapus foto lama dari storage jika ada
         if ($request->hasFile('foto_profil')) { 
-            // Hapus foto lama dari storage jika ada
+            // code simpan file foto baru dngn nama acak di database
             if ($user->foto_profil && Storage::disk('public')->exists($user->foto_profil)) {
                 Storage::disk('public')->delete($user->foto_profil);
             }

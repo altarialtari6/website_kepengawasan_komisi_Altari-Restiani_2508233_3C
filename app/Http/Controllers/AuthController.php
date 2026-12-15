@@ -37,12 +37,13 @@ class AuthController extends Controller
             'password.required' => 'Kata sandi wajib diisi.',
         ]);
 
+        // otak dari checkbox ingat sesi saya di login.blade.php
         $remember = $request->boolean('remember');
 
         if (Auth::attempt($credentials, $remember)) {
             $request->session()->regenerate();
 
-            // Arahkan ke ruang kerja sesuai peran pengguna
+            // role ke ruang kerja sesuai peran pengguna
             if (Auth::user()->role === 'admin') {
                 return redirect()->intended(route('admin.dashboard'))
                     ->with('success', 'Selamat datang kembali, ' . Auth::user()->name . '!');
