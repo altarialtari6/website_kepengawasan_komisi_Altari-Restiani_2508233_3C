@@ -39,7 +39,7 @@
                             </div>
                         </div>
                     </div>
-
+<!-- ini yg berhub dngn ProfileController.php -->
                     <div class="mb-3">
                         <label for="name" class="form-label small fw-semibold">Nama Lengkap</label>
                         <input type="text" id="name" name="name" value="{{ old('name', $user->name) }}"
@@ -78,7 +78,7 @@
                             @enderror
                         </div>
                     </div>
-
+<!-- sampe  sini -->
                     <div class="mb-4">
                         <label for="foto_profil" class="form-label small fw-semibold">Unggah Foto Profil Baru (Opsional)</label>
                         <input type="file" id="foto_profil" name="foto_profil"
